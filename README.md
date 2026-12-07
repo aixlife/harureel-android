@@ -1,17 +1,37 @@
+<div align="center">
+
 # 하루릴 (Harureel)
+
+**사진을 고르면 30초 세로 릴스가 됩니다.**<br>
+갤럭시(안드로이드) 폰에서 쓰는 앱이고, 분석과 영상 만들기 모두 폰 안에서 합니다.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 ![Android 13+](https://img.shields.io/badge/Android-13%2B-3DDC84)
+[![Release](https://img.shields.io/github/v/release/aixlife/harureel-android?color=1FA2ED)](https://github.com/aixlife/harureel-android/releases)
 
-갤럭시(안드로이드) 폰에서 사진을 고르면 30초 세로 릴스로 만들어 주는 앱입니다.
+### [하루릴 설치 파일 받기 (harureel.apk)](https://github.com/aixlife/harureel-android/releases/latest/download/harureel.apk)
+
+[전체 릴리스 보기](https://github.com/aixlife/harureel-android/releases/latest)
+
+[설치하기](#설치하기) · [쓰는 법](#쓰는-법) · [알아 둘 점](#알아-둘-점) · [직접 빌드하기](#직접-빌드하기) · [라이선스](#라이선스)
+
+</div>
+
+## 이런 분께 맞습니다
+
+| 이런 분 | 하루릴이 하는 일 |
+|---|---|
+| **사진은 많은데 고르기 귀찮은 분** | 같은 날 연달아 찍은 카메라 사진을 앨범으로 묶고, 잘 나온 컷을 골라 줘요 |
+| **올리기 전 편집 일을 줄이고 싶은 분** | 음악, 제목 자막, 마지막 기념 카드가 자동으로 붙고, 올릴 때 쓸 문구 한 줄도 복사할 수 있어요 |
+| **사진이 폰 밖으로 나가는 게 꺼려지는 분** | 사진은 폰 밖으로 나가지 않아요 |
+
+## 기능
 
 - 같은 날 연달아 찍은 카메라 사진을 앨범으로 알아서 묶어요. 이번 주·이번 달 모음도 만들어 둡니다.
 - 잘 나온 컷을 골라 주고, 컷마다 "왜 이 컷인지" 한 줄을 같이 보여 줘요. 마음에 안 들면 길게 눌러 비슷한 다른 사진으로 바꿀 수 있어요.
 - 음악, 제목 자막, 마지막 기념 카드(날짜·제목)가 자동으로 붙어요.
 - 저장이 끝나면 올릴 때 쓸 문구 한 줄을 복사할 수 있어요.
 - 사진은 폰 밖으로 나가지 않아요. 분석과 영상 만들기 모두 폰 안에서 합니다.
-
-### [하루릴 설치 파일 받기 (harureel.apk)](https://github.com/aixlife/harureel-android/releases/latest/download/harureel.apk)
 
 ## 설치하기
 
