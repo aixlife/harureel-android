@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 하루릴 아이콘: AI 생성 원본(docs/images/icon-source.jpg)을 108dp 배경층으로 쓴다. 그림은 가운데 60% 안에 있어 어떤 모양으로 잘려도 남는다 -->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@mipmap/ic_launcher_full" />
+    <foreground android:drawable="@android:color/transparent" />
+</adaptive-icon>

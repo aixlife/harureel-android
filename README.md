@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/images/icon.png" width="128" alt="하루릴 아이콘">
+
 # 하루릴 (Harureel)
 
 **사진을 고르면 30초 세로 릴스가 됩니다.**<br>
